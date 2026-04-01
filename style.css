@@ -1,0 +1,70 @@
+body {
+  background: linear-gradient(135deg, #ff7a18, #af002d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  width: 350px;
+  background: #111;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 🔥 центрирует всё внутри */
+}
+
+.display {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: right;
+  display: block;
+  margin: 0 auto 20px;  /* убрала большое 55px */
+
+  height: 80px;         /* 🔥 увеличили высоту */
+  font-size: 32px;      /* 🔥 увеличили текст */
+  padding: 10px 15px;   /* 🔥 чтобы цифры не прилипали */
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 27px;
+  font-size: 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #555;
+}
+
+.equal {
+  background: #00ffcc;
+  color: black;
+}
+
+.equal:hover {
+  background: #00e6b8;
+}
+
+.clear {
+  background: #ff4d4d;
+}
+
+.clear:hover {
+  background: #ff1a1a;
+}
